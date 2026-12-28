@@ -4,728 +4,488 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TKJ ACADEMY - Pusat pembelajaran Teknik Komputer dan Jaringan">
-<title>TKJ ACADEMY | Belajar Teknik Komputer dan Jaringan</title>
+<meta name="description" content="TKJ ACADEMY - Portal pembelajaran Teknik Komputer dan Jaringan SMK Islam Assalam.">
+<title>TKJ ACADEMY | Portal Pembelajaran TKJ</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --blue: #0756a5;
-  --dark-blue: #06366c;
-  --orange: #f28c28;
-  --dark: #202a35;
-  --gray: #687586;
-  --light: #f4f6f9;
-  --white: #ffffff;
-}
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+:root {
+    --blue: #07539b;
+    --dark-blue: #07376a;
+    --light-blue: #eaf3fc;
+    --text: #252a31;
+    --muted: #737d89;
+    --border: #e5e9ef;
+    --white: #ffffff;
 }
 
 body {
-  font-family: 'Open Sans', sans-serif;
-  color: var(--dark);
-  background: var(--white);
-  line-height: 1.7;
+    font-family: 'Inter', Arial, sans-serif;
+    color: var(--text);
+    background: #f6f8fb;
+    line-height: 1.7;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+    color: inherit;
+    text-decoration: none;
 }
 
 img {
-  max-width: 100%;
-  display: block;
+    max-width: 100%;
+    display: block;
 }
 
 .container {
-  width: min(1180px, 92%);
-  margin: auto;
+    width: 92%;
+    max-width: 1180px;
+    margin: auto;
 }
 
 /* TOP BAR */
 
-.topbar {
-  background: #101820;
-  color: white;
-  font-size: 12px;
+.top-bar {
+    background: #07376a;
+    color: white;
+    font-size: 12px;
+    padding: 8px 0;
 }
 
-.topbar-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 38px;
-  gap: 15px;
-}
-
-.topbar-links {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.topbar a:hover {
-  color: var(--orange);
-}
-
-.pmb-button {
-  background: var(--orange);
-  color: white;
-  padding: 7px 16px;
-  font-weight: 700;
+.top-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
 }
 
 /* HEADER */
 
-.header {
-  background: white;
-  border-bottom: 1px solid #e8edf2;
+.site-header {
+    background: white;
+    border-bottom: 1px solid var(--border);
 }
 
 .header-inner {
-  min-height: 112px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+    min-height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
 }
 
-.brand img {
-  width: 75px;
-  height: 75px;
-  object-fit: contain;
+.brand-logo {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #f1f5fa;
+    padding: 4px;
 }
 
-.brand-name h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 23px;
-  font-weight: 800;
-  color: var(--blue);
-  line-height: 1.2;
+.logo-fallback {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 8px;
 }
 
-.brand-name p {
-  color: #788493;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  font-weight: 700;
+.brand-name {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark-blue);
+    letter-spacing: -1px;
 }
 
-.header-tools {
-  display: flex;
-  align-items: center;
-  gap: 20px;
+.brand-description {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: -2px;
 }
 
-.search-button,
-.menu-button {
-  border: none;
-  background: none;
-  font-size: 25px;
-  cursor: pointer;
-  color: var(--dark);
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-search {
+    border: 1px solid var(--border);
+    padding: 10px 14px;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
 }
 
 /* NAVIGATION */
 
-.navbar {
-  background: var(--blue);
-  color: white;
+.navigation {
+    background: var(--blue);
+    color: white;
 }
 
 .nav-inner {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-  min-height: 52px;
-  flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.nav-inner a {
-  font-size: 13px;
-  font-weight: 700;
-  padding: 15px 0;
-  transition: .2s;
+.nav-menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
 }
 
-.nav-inner a:hover {
-  color: #ffd49f;
+.nav-menu a {
+    display: block;
+    padding: 15px 17px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background: #063d75;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    padding: 10px;
+    cursor: pointer;
 }
 
 /* SEARCH */
 
 .search-panel {
-  display: none;
-  background: #eef3f8;
-  padding: 15px 0;
+    display: none;
+    background: white;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
 }
 
-.search-panel.active {
-  display: block;
+.search-panel.show {
+    display: block;
 }
 
-.search-panel input {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #d7dfe8;
-  border-radius: 4px;
-  font-size: 14px;
+.search-form {
+    display: flex;
+    gap: 8px;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.search-form button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 5px;
+    background: var(--blue);
+    color: white;
+    cursor: pointer;
+}
+
+/* BREAKING / INFO BAR */
+
+.info-bar {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0;
+}
+
+.info-inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.info-label {
+    background: #e63b3b;
+    color: white;
+    padding: 4px 9px;
+    border-radius: 3px;
+    font-weight: 700;
 }
 
 /* HERO */
 
 .hero {
-  background: linear-gradient(110deg, #06417f, #0875bd 70%, #f28c28);
-  color: white;
-  padding: 58px 0;
-  position: relative;
-  overflow: hidden;
+    position: relative;
+    min-height: 390px;
+    margin-top: 28px;
+    border-radius: 8px;
+    overflow: hidden;
+    background:
+      linear-gradient(90deg,rgba(3,29,57,.91),rgba(3,29,57,.30)),
+      url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600") center/cover;
+    display: flex;
+    align-items: center;
+    color: white;
 }
 
 .hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 850px;
+    padding: 45px;
+    max-width: 700px;
 }
 
 .hero-label {
-  display: inline-block;
-  background: rgba(255,255,255,.15);
-  border: 1px solid rgba(255,255,255,.35);
-  padding: 6px 14px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  margin-bottom: 17px;
+    display: inline-block;
+    background: #f0a52b;
+    color: #182333;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 6px 12px;
+    border-radius: 3px;
+    margin-bottom: 17px;
 }
 
-.hero h2 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: clamp(28px, 5vw, 46px);
-  line-height: 1.25;
-  margin-bottom: 15px;
+.hero h1 {
+    font-size: clamp(30px,5vw,49px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 800;
 }
 
 .hero p {
-  max-width: 700px;
-  font-size: 15px;
-  color: #e6f1ff;
+    font-size: 15px;
+    color: #e4edf8;
+    max-width: 590px;
 }
 
-.hero-decoration {
-  position: absolute;
-  right: -50px;
-  top: -100px;
-  width: 350px;
-  height: 350px;
-  border: 45px solid rgba(255,255,255,.08);
-  border-radius: 50%;
+.hero-button {
+    display: inline-block;
+    background: white;
+    color: var(--dark-blue);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 12px 20px;
+    border-radius: 4px;
+    margin-top: 23px;
 }
 
 /* BREADCRUMB */
 
 .breadcrumb {
-  background: #f4f6f8;
-  border-bottom: 1px solid #e7ebef;
-  padding: 13px 0;
-  font-size: 12px;
-  color: #788493;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 20px 0;
 }
 
 .breadcrumb a {
-  color: var(--blue);
-  font-weight: 700;
-}
-
-/* CONTENT */
-
-.page-content {
-  padding: 45px 0 65px;
-}
-
-.content-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(260px, .9fr);
-  gap: 38px;
-}
-
-.article-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 17px;
-  font-size: 12px;
-  color: var(--gray);
-  margin-bottom: 20px;
-}
-
-.article-title {
-  font-family: 'Montserrat', sans-serif;
-  font-size: clamp(25px, 4vw, 34px);
-  line-height: 1.35;
-  margin-bottom: 20px;
-  color: #1d2c3d;
-}
-
-.article-intro {
-  font-size: 15px;
-  color: #526171;
-  margin-bottom: 25px;
-}
-  /* ==============================
-   BAGIAN 2/5 - STYLE LANJUTAN
-================================ */
-
-/* ISI ARTIKEL */
-.article-body {
-    color: #394655;
-    font-size: 15px;
-    line-height: 1.9;
-}
-
-.article-body p {
-    margin-bottom: 18px;
-}
-
-.article-body h2 {
-    color: var(--dark-blue);
-    font-size: 25px;
-    margin: 35px 0 15px;
-    line-height: 1.4;
-    border-left: 5px solid var(--orange);
-    padding-left: 14px;
-}
-
-.article-body h3 {
     color: var(--blue);
-    font-size: 20px;
-    margin: 25px 0 12px;
 }
 
-.article-body ul,
-.article-body ol {
-    margin: 15px 0 20px 25px;
-}
-
-.article-body li {
-    margin-bottom: 9px;
-}
-
-.article-body strong {
-    color: #183b60;
-}
-
-.article-image {
-    width: 100%;
-    height: auto;
-    max-height: 430px;
-    object-fit: cover;
-    border-radius: 5px;
-    margin: 15px 0 22px;
-}
-
-.image-caption {
-    color: #8993a0;
-    font-size: 12px;
-    text-align: center;
-    margin-top: -15px;
-    margin-bottom: 22px;
-}
-
-.info-box {
-    background: #eef6ff;
-    border-left: 4px solid var(--blue);
-    padding: 18px 20px;
-    margin: 22px 0;
-    border-radius: 4px;
-}
-
-.warning-box {
-    background: #fff5e9;
-    border-left: 4px solid var(--orange);
-    padding: 18px 20px;
-    margin: 22px 0;
-    border-radius: 4px;
-}
-
-.article-body pre {
-    background: #172333;
-    color: #e8f1ff;
-    padding: 20px;
-    border-radius: 6px;
-    overflow-x: auto;
-    margin: 20px 0;
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.article-body code {
-    font-family: Consolas, monospace;
-}
-
-.article-body table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 22px 0;
-    font-size: 14px;
-}
-
-.article-body th,
-.article-body td {
-    border: 1px solid #dce3eb;
-    padding: 12px;
-    text-align: left;
-}
-
-.article-body th {
-    background: var(--blue);
-    color: white;
-}
-
-.article-body tr:nth-child(even) {
-    background: #f5f8fb;
-}
-
-/* SIDEBAR */
-.sidebar {
-    min-width: 0;
-}
-
-.sidebar-widget {
-    background: white;
-    border: 1px solid #e8edf2;
-    margin-bottom: 25px;
-    padding: 20px;
-}
-
-.widget-title {
-    font-size: 18px;
-    color: var(--dark-blue);
-    font-weight: 700;
-    padding-bottom: 13px;
-    margin-bottom: 17px;
-    border-bottom: 2px solid var(--orange);
-}
-
-.sidebar-post {
-    display: flex;
-    gap: 13px;
-    margin-bottom: 17px;
-    align-items: flex-start;
-}
-
-.sidebar-post img {
-    width: 85px;
-    height: 70px;
-    object-fit: cover;
-    border-radius: 4px;
-    flex-shrink: 0;
-}
-
-.sidebar-post a {
-    color: #26394d;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-    line-height: 1.5;
-}
-
-.sidebar-post a:hover {
-    color: var(--orange);
-}
-
-.sidebar-post small {
-    display: block;
-    color: #929ba6;
-    font-size: 11px;
-    margin-top: 5px;
-}
-
-/* KARTU MATERI */
-.related-section {
-    margin-top: 55px;
-    padding-top: 30px;
-    border-top: 1px solid #e6eaf0;
-}
+/* SECTION TITLE */
 
 .section-heading {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 25px;
-    gap: 15px;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border);
 }
 
 .section-heading h2 {
+    font-size: 21px;
     color: var(--dark-blue);
-    font-size: 24px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--blue);
+    margin-bottom: -2px;
 }
 
-.section-heading span {
-    color: var(--orange);
-    font-size: 13px;
+.section-heading a {
+    font-size: 12px;
+    color: var(--blue);
     font-weight: 700;
 }
 
-.related-grid {
+/* NEWS CARDS */
+
+.news-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
 }
 
-.related-card {
+.news-card {
     background: white;
-    border: 1px solid #e8edf2;
-    border-radius: 5px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
     overflow: hidden;
     transition: .25s;
 }
 
-.related-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(0,0,0,.09);
+.news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,.08);
 }
 
-.related-card img {
+.news-card img {
     width: 100%;
-    height: 180px;
+    height: 190px;
     object-fit: cover;
-    display: block;
 }
 
-.related-card-content {
+.news-card-content {
     padding: 17px;
 }
 
-.related-card-content small {
-    color: var(--orange);
-    font-size: 11px;
-    font-weight: 700;
+.category {
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 800;
     text-transform: uppercase;
 }
 
-.related-card-content h3 {
+.news-card h3 {
     font-size: 16px;
     line-height: 1.5;
-    margin: 9px 0;
-    color: var(--dark-blue);
+    margin: 8px 0;
 }
 
-.related-card-content p {
-    color: #758191;
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.read-more {
-    display: inline-block;
-    margin-top: 12px;
-    color: var(--blue);
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-/* FOOTER */
-.site-footer {
-    margin-top: 60px;
-    background: #102b49;
-    color: #d8e3ef;
-}
-
-.footer-main {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 35px;
-    padding-top: 45px;
-    padding-bottom: 40px;
-}
-
-.footer-column h3 {
-    color: white;
-    font-size: 17px;
-    margin-bottom: 17px;
-}
-
-.footer-column p {
-    color: #b8c7d8;
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.footer-column a {
-    display: block;
-    color: #b8c7d8;
-    font-size: 13px;
-    text-decoration: none;
-    margin-bottom: 11px;
-}
-
-.footer-column a:hover {
-    color: var(--orange);
-}
-
-.footer-bottom {
-    background: #0b2037;
-    padding: 17px;
-    text-align: center;
+.news-card p {
+    color: var(--muted);
     font-size: 12px;
-    color: #a9bacd;
 }
 
-/* TOMBOL KEMBALI KE ATAS */
-.back-top {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    width: 42px;
-    height: 42px;
-    border: none;
-    border-radius: 4px;
-    background: var(--orange);
-    color: white;
-    font-size: 20px;
-    cursor: pointer;
-    z-index: 100;
+.news-meta {
+    font-size: 11px;
+    color: #929ba6;
+    margin-top: 12px;
 }
 
-/* RESPONSIVE HP */
-@media (max-width: 900px) {
-    .content-layout {
-        grid-template-columns: 1fr;
-    }
+/* RESPONSIVE */
 
-    .sidebar {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 15px;
-    }
-
-    .related-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .footer-main {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (max-width: 600px) {
-    .container {
-        width: 92%;
-    }
-
-    .topbar {
-        display: none;
-    }
-
+@media(max-width:850px) {
     .header-inner {
-        min-height: 75px;
+        min-height: 78px;
     }
 
-    .logo-area h1 {
-        font-size: 20px;
-    }
-
-    .logo-area p {
-        font-size: 10px;
-    }
-
-    .nav-menu {
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    .nav-menu a {
-        padding: 13px 5px;
-        border-top: 1px solid #edf0f4;
+    .brand-name {
+        font-size: 19px;
     }
 
     .menu-toggle {
         display: block;
     }
 
+    .nav-inner {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 12px 15px;
+        border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
     .hero {
-        padding: 40px 0;
+        min-height: 340px;
     }
 
-    .hero h1 {
-        font-size: 25px;
+    .hero-content {
+        padding: 28px;
+    }
+}
+
+@media(max-width:550px) {
+    .top-inner {
+        font-size: 10px;
     }
 
-    .content-layout {
-        display: block;
+    .brand-logo,
+    .logo-fallback {
+        width: 48px;
+        height: 48px;
     }
 
-    .article-title {
-        font-size: 25px;
+    .brand-name {
+        font-size: 17px;
     }
 
-    .article-body h2 {
-        font-size: 21px;
+    .brand-description {
+        font-size: 9px;
     }
 
-    .sidebar {
-        display: block;
-        margin-top: 35px;
+    .header-search {
+        padding: 8px;
     }
 
-    .related-grid {
+    .news-grid {
         grid-template-columns: 1fr;
     }
 
-    .related-card img {
-        height: 200px;
+    .news-card img {
+        height: 210px;
     }
 
-    .footer-main {
-        grid-template-columns: 1fr;
-        gap: 25px;
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero-content {
+        padding: 23px;
+    }
+
+    .hero p {
+        font-size: 13px;
     }
 }
 </style>
 </head>
-<!-- =================================
-     BAGIAN 3/5 - HEADER DAN STRUKTUR
-================================== -->
-
 <body>
 
 <!-- TOP BAR -->
-<div class="topbar">
-    <div class="container topbar-inner">
-        <div class="topbar-left">
-            <span>TKJ ACADEMY</span>
-            <span>•</span>
-            <span>Media Pembelajaran Teknik Komputer dan Jaringan</span>
-        </div>
-        <div class="topbar-right">
-            <a href="#materi">Materi</a>
-            <a href="#latihan">Latihan</a>
-            <a href="#tentang">Tentang</a>
-        </div>
+<div class="top-bar">
+    <div class="container top-inner">
+        <span>Selamat Datang di TKJ ACADEMY</span>
+        <span>SMK ISLAM ASSALAM | MEDIA PEMBELAJARAN</span>
     </div>
 </div>
 
@@ -733,1260 +493,1455 @@ img {
 <header class="site-header">
     <div class="container header-inner">
 
-        <div class="logo-area">
-            <div class="logo-mark">TKJ</div>
-            <div>
-                <h1>TKJ ACADEMY</h1>
-                <p>TECHNOLOGY • NETWORK • LEARNING</p>
+        <a href="#" class="brand">
+            <!-- LOGO SEKOLAH -->
+            <img
+                src="URL_LOGO_SEKOLAH"
+                alt="Logo SMK Islam Assalam"
+                class="brand-logo"
+                onerror="this.style.display='none';document.getElementById('logoFallback').style.display='flex';"
+            >
+
+            <div class="logo-fallback" id="logoFallback" style="display:none;">
+                TKJ
             </div>
-        </div>
 
-        <div class="header-tools">
-            <button class="search-toggle" onclick="toggleSearch()" aria-label="Buka pencarian">
-                🔍
+            <div>
+                <div class="brand-name">TKJ ACADEMY</div>
+                <div class="brand-description">
+                    SMK ISLAM ASSALAM
+                </div>
+            </div>
+        </a>
+
+        <div class="header-right">
+            <button class="header-search" onclick="toggleSearch()">
+                🔍 Cari Materi
             </button>
-
-            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Buka menu">
+            <button class="menu-toggle" onclick="toggleMenu()">
                 ☰
             </button>
         </div>
-    </div>
 
-    <div class="container search-area" id="searchArea">
-        <input
-            type="search"
-            id="searchInput"
-            placeholder="Cari materi TKJ..."
-            oninput="searchMaterial()"
-        >
-        <div id="searchResults"></div>
     </div>
 </header>
 
-<!-- NAVIGASI -->
-<nav class="main-navigation">
-    <div class="container">
-        <div class="nav-menu" id="navMenu">
-            <a href="#beranda">BERANDA</a>
-            <a href="#materi">MATERI TKJ</a>
-            <a href="#jaringan">JARINGAN</a>
-            <a href="#hardware">HARDWARE</a>
-            <a href="#software">SOFTWARE</a>
-            <a href="#keamanan">CYBER SECURITY</a>
-            <a href="#latihan">LATIHAN</a>
-        </div>
+<!-- NAVIGATION -->
+<nav class="navigation">
+    <div class="container nav-inner">
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#beranda" class="active">Beranda</a></li>
+            <li><a href="#berita">Berita</a></li>
+            <li><a href="#materi">Materi TKJ</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#praktik">Praktikum</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+        </ul>
     </div>
 </nav>
 
-<!-- BANNER JUDUL -->
-<section class="hero" id="beranda">
+<!-- SEARCH PANEL -->
+<div class="search-panel" id="searchPanel">
     <div class="container">
+        <form class="search-form" onsubmit="searchWebsite(event)">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Cari materi komputer, jaringan, IP Address..."
+            >
+            <button type="submit">Cari</button>
+        </form>
+        <div id="searchResults"></div>
+    </div>
+</div>
+
+<!-- INFO BAR -->
+<div class="info-bar">
+    <div class="container info-inner">
+        <span class="info-label">INFORMASI</span>
+        <span>
+            Portal pembelajaran Teknik Komputer dan Jaringan
+            SMK Islam Assalam.
+        </span>
+    </div>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="container" id="beranda">
+
+    <!-- HERO BANNER -->
+    <section class="hero">
         <div class="hero-content">
-            <span class="hero-label">PUSAT PEMBELAJARAN TKJ</span>
-            <h1>Belajar Teknik Komputer dan Jaringan</h1>
+            <span class="hero-label">PORTAL PEMBELAJARAN TKJ</span>
+
+            <h1>
+                Mengenal Dunia Teknologi
+                Komputer dan Jaringan
+            </h1>
+
             <p>
-                Mengenal dunia komputer, jaringan, server, sistem operasi,
-                pemrograman web, dan keamanan jaringan melalui materi
-                pembelajaran yang terstruktur.
+                Selamat datang di TKJ ACADEMY.
+                Tempat belajar teknologi komputer, jaringan,
+                perangkat keras, sistem operasi, server,
+                dan perkembangan teknologi informasi.
             </p>
+
+            <a href="#materi" class="hero-button">
+                MULAI BELAJAR →
+            </a>
+        </div>
+    </section>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <a href="#beranda">Beranda</a>
+        &nbsp; / &nbsp;
+        Portal Pembelajaran
+        &nbsp; / &nbsp;
+        Teknik Komputer dan Jaringan
+    </div>
+
+    <!-- BERITA TERBARU -->
+    <section id="berita" style="margin-bottom:45px;">
+
+        <div class="section-heading">
+            <h2>Artikel dan Informasi TKJ</h2>
+            <a href="#materi">LIHAT MATERI →</a>
+        </div>
+
+        <div class="news-grid">
+
+            <!-- ARTIKEL 1 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900"
+                    alt="Komponen komputer"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">HARDWARE</span>
+
+                    <h3>
+                        Mengenal Komponen Utama Perangkat Keras Komputer
+                    </h3>
+
+                    <p>
+                        Pelajari berbagai komponen komputer,
+                        mulai dari motherboard, prosesor,
+                        RAM, hingga media penyimpanan.
+                    </p>
+
+                    <div class="news-meta">
+                        Materi Dasar TKJ
+                    </div>
+                </div>
+            </article>
+
+            <!-- ARTIKEL 2 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900"
+                    alt="Infrastruktur server"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">SERVER</span>
+
+                    <h3>
+                        Mengenal Server dan Fungsinya dalam Jaringan
+                    </h3>
+
+                    <p>
+                        Memahami peran server dalam menyediakan
+                        layanan dan sumber daya bagi perangkat
+                        yang terhubung ke jaringan.
+                    </p>
+
+                    <div class="news-meta">
+                        Materi Jaringan
+                    </div>
+                </div>
+            </article>
+
+            <!-- ARTIKEL 3 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900"
+                    alt="Aktivitas teknologi"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">TEKNOLOGI</span>
+
+                    <h3>
+                        Perkembangan Teknologi Informasi di Era Digital
+                    </h3>
+
+                    <p>
+                        Mengenal perkembangan teknologi informasi
+                        serta pengaruhnya terhadap pendidikan,
+                        komunikasi, dan kehidupan sehari-hari.
+                    </p>
+
+                    <div class="news-meta">
+                        Wawasan Teknologi
+                    </div>
+                </div>
+            </article>
+
+            <!-- ARTIKEL 4 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900"
+                    alt="Kegiatan praktik teknologi"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">PRAKTIKUM</span>
+
+                    <h3>
+                        Pentingnya Praktik dalam Pembelajaran TKJ
+                    </h3>
+
+                    <p>
+                        Keterampilan praktik membantu siswa
+                        memahami cara kerja perangkat dan
+                        teknologi secara langsung.
+                    </p>
+
+                    <div class="news-meta">
+                        Kegiatan Pembelajaran
+                    </div>
+                </div>
+            </article>
+
+            <!-- ARTIKEL 5 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1563770660941-10a63607739e?w=900"
+                    alt="Perangkat jaringan komputer"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">NETWORKING</span>
+
+                    <h3>
+                        Mengenal Perangkat Jaringan Komputer
+                    </h3>
+
+                    <p>
+                        Mengenal fungsi router, switch,
+                        access point, modem, dan perangkat
+                        pendukung jaringan lainnya.
+                    </p>
+
+                    <div class="news-meta">
+                        Materi Jaringan
+                    </div>
+                </div>
+            </article>
+
+            <!-- ARTIKEL 6 -->
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                    alt="Pembelajaran teknologi"
+                    loading="lazy"
+                >
+
+                <div class="news-card-content">
+                    <span class="category">PEMBELAJARAN</span>
+
+                    <h3>
+                        Membangun Kemampuan Dasar sebagai Siswa TKJ
+                    </h3>
+
+                    <p>
+                        Mengenal keterampilan dasar yang
+                        dibutuhkan untuk mempelajari komputer
+                        dan jaringan secara bertahap.
+                    </p>
+
+                    <div class="news-meta">
+                        Panduan Siswa
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PENGANTAR MATERI -->
+    <section id="materi" style="margin-bottom:45px;">
+
+        <div class="section-heading">
+            <h2>Jelajahi Materi Pembelajaran</h2>
+            <a href="#daftar-materi">SEMUA MATERI →</a>
+        </div>
+
+        <p style="color:#737d89;font-size:14px;margin-bottom:20px;">
+            Pelajari berbagai bidang Teknik Komputer dan Jaringan
+            melalui materi yang disusun secara bertahap.
+        </p>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=900"
+                    alt="Perangkat komputer"
+                    loading="lazy"
+                >
+                <div class="news-card-content">
+                    <span class="category">DASAR KOMPUTER</span>
+                    <h3>Dasar-Dasar Komputer</h3>
+                    <p>Pelajari sejarah, komponen, cara kerja, dan fungsi komputer.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900"
+                    alt="Perangkat jaringan"
+                    loading="lazy"
+                >
+                <div class="news-card-content">
+                    <span class="category">JARINGAN</span>
+                    <h3>Dasar Jaringan Komputer</h3>
+                    <p>Pelajari LAN, MAN, WAN, topologi, dan komunikasi data.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                    alt="Teknologi informasi"
+                    loading="lazy"
+                >
+                <div class="news-card-content">
+                    <span class="category">SISTEM OPERASI</span>
+                    <h3>Sistem Operasi Komputer</h3>
+                    <p>Mengenal Windows, Linux, fungsi sistem operasi, dan manajemen file.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    <!-- ARTIKEL UTAMA -->
+<section style="margin-bottom:45px;">
+
+    <div class="section-heading">
+        <h2>Artikel Pilihan</h2>
+        <a href="#daftar-materi">SELENGKAPNYA →</a>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:22px;">
+
+        <article class="news-card">
+            <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200"
+                alt="Teknologi jaringan dan komputer"
+                style="height:300px;"
+                loading="lazy"
+            >
+            <div class="news-card-content">
+                <span class="category">ARTIKEL UTAMA</span>
+                <h3 style="font-size:22px;">
+                    Mengenal Teknik Komputer dan Jaringan sebagai Bidang Keahlian
+                </h3>
+                <p>
+                    Teknik Komputer dan Jaringan merupakan bidang
+                    pembelajaran yang berfokus pada komputer,
+                    jaringan komunikasi, sistem operasi,
+                    perangkat keras, dan teknologi informasi.
+                </p>
+                <div class="news-meta">TKJ ACADEMY · Materi Pembelajaran</div>
+            </div>
+        </article>
+
+        <div style="display:flex;flex-direction:column;gap:15px;">
+
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=900"
+                    alt="Peralatan teknologi"
+                    style="height:150px;"
+                    loading="lazy"
+                >
+                <div class="news-card-content">
+                    <span class="category">PRAKTIK</span>
+                    <h3>Belajar Mengenali Perangkat Komputer</h3>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <img
+                    src="https://images.unsplash.com/photo-1520869562399-e772f042f422?w=900"
+                    alt="Ruang komputer"
+                    style="height:150px;"
+                    loading="lazy"
+                >
+                <div class="news-card-content">
+                    <span class="category">TEKNOLOGI</span>
+                    <h3>Peran Komputer dalam Kehidupan Modern</h3>
+                </div>
+            </article>
+
         </div>
     </div>
 </section>
 
-<!-- BREADCRUMB -->
-<div class="container breadcrumb">
-    <a href="#beranda">Beranda</a>
-    <span>›</span>
-    <a href="#materi">Materi Pembelajaran</a>
-    <span>›</span>
-    <strong>Teknik Komputer dan Jaringan</strong>
-</div>
+<!-- DAFTAR MATERI -->
+<section id="daftar-materi" style="margin-bottom:50px;">
 
-<!-- KONTEN UTAMA -->
-<main class="container content-layout">
+    <div class="section-heading">
+        <h2>Materi Lengkap Teknik Komputer dan Jaringan</h2>
+    </div>
 
-    <!-- KOLOM ARTIKEL -->
-    <article class="main-article">
+    <p style="font-size:14px;color:#737d89;margin-bottom:25px;">
+        Kumpulan materi pembelajaran TKJ dari dasar hingga
+        pengenalan teknologi jaringan tingkat lanjut.
+    </p>
 
-        <div class="article-meta">
-            <span>📚 MATERI PEMBELAJARAN</span>
-            <span>•</span>
-            <span>TKJ ACADEMY</span>
-        </div>
-
-        <h1 class="article-title">
-            Panduan Lengkap Teknik Komputer dan Jaringan untuk Siswa SMK
-        </h1>
-
-        <div class="article-info">
-            <span>📅 Materi Pembelajaran</span>
-            <span>👨‍💻 Bidang TKJ</span>
-            <span>⏱️ Panduan Belajar</span>
-        </div>
-
-        <p class="article-intro">
-            Teknik Komputer dan Jaringan merupakan bidang keahlian yang
-            mempelajari komputer, perangkat keras, perangkat lunak,
-            jaringan komputer, administrasi server, serta teknologi
-            informasi yang digunakan dalam kehidupan sehari-hari.
-        </p>
-
-        <img
-            class="article-image"
-            src="https://smkiassalamjambewangi.wordpress.com/wp-content/uploads/2021/02/img20201223065707.jpg"
-            alt="Ilustrasi pembelajaran komputer dan jaringan"
-            onerror="this.style.display='none'"
-        >
-
-        <div class="article-body">
-
-            <div class="info-box">
-                <strong>Tujuan pembelajaran:</strong>
-                Setelah mempelajari materi ini, siswa diharapkan memahami
-                dasar komputer, mampu mengenali perangkat jaringan,
-                memahami konsep IP Address, dan melakukan praktik jaringan
-                sederhana secara aman.
-            </div>
-
-            <!-- PENGANTAR -->
-            <h2 id="materi">1. Mengenal Teknik Komputer dan Jaringan</h2>
+    <!-- MATERI 1 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 01 · DASAR KOMPUTER</span>
+            <h3 style="font-size:22px;">1. Pengertian Komputer</h3>
 
             <p>
-                Teknik Komputer dan Jaringan atau TKJ adalah salah satu
-                kompetensi keahlian di Sekolah Menengah Kejuruan (SMK).
-                Bidang ini berhubungan dengan teknologi komputer dan
-                komunikasi data.
-            </p>
-
-            <p>
-                Dalam pembelajaran TKJ, siswa tidak hanya mempelajari
-                teori. Siswa juga melakukan praktik seperti merakit
-                komputer, memasang sistem operasi, membuat kabel jaringan,
-                mengatur alamat IP, dan melakukan konfigurasi perangkat
-                jaringan.
-            </p>
-
-            <h3>Tujuan mempelajari TKJ</h3>
-
-            <ul>
-                <li>Memahami komponen dan cara kerja komputer.</li>
-                <li>Mengenal perangkat jaringan dan fungsinya.</li>
-                <li>Memahami konsep komunikasi data.</li>
-                <li>Mempelajari konfigurasi jaringan komputer.</li>
-                <li>Mengenal sistem operasi Windows dan Linux.</li>
-                <li>Memahami dasar administrasi server.</li>
-                <li>Mempelajari dasar pembuatan website.</li>
-                <li>Memahami keamanan sistem dan jaringan.</li>
-            </ul>
-
-            <h2>2. Pengertian Komputer</h2>
-
-            <p>
-                Komputer merupakan perangkat elektronik yang menerima
-                data, memproses data berdasarkan instruksi, menyimpan
-                informasi, dan menghasilkan keluaran berupa informasi
+                Komputer adalah perangkat elektronik yang menerima
+                data, mengolah data berdasarkan instruksi,
+                menyimpan informasi, dan menghasilkan keluaran
                 yang dapat digunakan oleh manusia.
             </p>
 
-            <h3>Empat proses utama komputer</h3>
-
-            <ol>
-                <li><strong>Input:</strong> proses memasukkan data.</li>
-                <li><strong>Processing:</strong> proses pengolahan data.</li>
-                <li><strong>Output:</strong> proses menampilkan hasil.</li>
-                <li><strong>Storage:</strong> proses menyimpan data.</li>
-            </ol>
-
-            <h3>Contoh perangkat input</h3>
-
-            <ul>
-                <li>Keyboard.</li>
-                <li>Mouse.</li>
-                <li>Scanner.</li>
-                <li>Microphone.</li>
-                <li>Webcam.</li>
+            <h4 style="margin-top:18px;">Komponen utama komputer</h4>
+            <ul style="padding-left:22px;">
+                <li><b>Input:</b> perangkat untuk memasukkan data.</li>
+                <li><b>Process:</b> bagian yang mengolah data.</li>
+                <li><b>Output:</b> perangkat yang menampilkan hasil.</li>
+                <li><b>Storage:</b> tempat penyimpanan data.</li>
             </ul>
 
-            <h3>Contoh perangkat output</h3>
-
-            <ul>
-                <li>Monitor.</li>
-                <li>Printer.</li>
-                <li>Speaker.</li>
-                <li>Projector.</li>
-            </ul>
-
-            <div class="info-box">
-                <strong>Catatan TKJ:</strong>
-                Input, processing, output, dan storage merupakan konsep
-                dasar yang penting untuk memahami bagaimana sebuah
-                komputer bekerja.
-            </div>
-
-            <h2>3. Komponen Utama Komputer</h2>
-
+            <h4 style="margin-top:18px;">Contoh perangkat komputer</h4>
             <p>
-                Komputer tersusun dari berbagai komponen yang bekerja
-                bersama. Setiap komponen memiliki tugas masing-masing
-                agar sistem dapat berjalan dengan baik.
+                Keyboard, mouse, monitor, motherboard,
+                prosesor, RAM, SSD, HDD, dan power supply.
             </p>
-
-            <h3>Komponen penting komputer</h3>
-
-            <ul>
-                <li><strong>Processor (CPU):</strong> menjalankan instruksi dan mengolah data.</li>
-                <li><strong>Motherboard:</strong> papan utama penghubung komponen.</li>
-                <li><strong>RAM:</strong> menyimpan data sementara saat komputer bekerja.</li>
-                <li><strong>Storage:</strong> menyimpan sistem operasi dan file.</li>
-                <li><strong>Power Supply:</strong> menyediakan daya listrik untuk komponen.</li>
-                <li><strong>GPU:</strong> membantu pemrosesan grafis.</li>
-                <li><strong>Cooling System:</strong> membantu menjaga suhu komponen.</li>
-            </ul>
-
-            <h3>Perbedaan RAM dan Storage</h3>
-
-            <table>
-                <tr>
-                    <th>RAM</th>
-                    <th>Storage</th>
-                </tr>
-                <tr>
-                    <td>Penyimpanan sementara</td>
-                    <td>Penyimpanan jangka panjang</td>
-                </tr>
-                <tr>
-                    <td>Data hilang saat daya mati</td>
-                    <td>Data tetap tersimpan saat daya mati</td>
-                </tr>
-                <tr>
-                    <td>Mendukung proses aplikasi</td>
-                    <td>Menyimpan aplikasi dan file</td>
-                </tr>
-            </table>
-
-            <h2 id="jaringan">4. Dasar Jaringan Komputer</h2>
-
-            <p>
-                Jaringan komputer adalah hubungan antara dua atau lebih
-                perangkat yang memungkinkan pertukaran data dan
-                penggunaan sumber daya secara bersama-sama.
-            </p>
-
-            <p>
-                Contohnya adalah komputer di laboratorium sekolah yang
-                terhubung ke jaringan lokal sehingga dapat saling
-                berkomunikasi dan menggunakan printer bersama.
-            </p>
-
-            <h3>Manfaat jaringan komputer</h3>
-
-            <ul>
-                <li>Mempermudah pertukaran file.</li>
-                <li>Berbagi koneksi internet.</li>
-                <li>Berbagi perangkat seperti printer.</li>
-                <li>Mendukung komunikasi antarperangkat.</li>
-                <li>Mempermudah pengelolaan data.</li>
-            </ul>
-
-            <h3>Jenis jaringan berdasarkan jangkauan</h3>
-
-            <table>
-                <tr>
-                    <th>Jenis</th>
-                    <th>Pengertian</th>
-                    <th>Contoh</th>
-                </tr>
-                <tr>
-                    <td>PAN</td>
-                    <td>Jaringan area pribadi.</td>
-                    <td>Bluetooth HP.</td>
-                </tr>
-                <tr>
-                    <td>LAN</td>
-                    <td>Jaringan area lokal.</td>
-                    <td>Jaringan lab sekolah.</td>
-                </tr>
-                <tr>
-                    <td>MAN</td>
-                    <td>Jaringan dalam wilayah metropolitan.</td>
-                    <td>Jaringan antarkantor dalam kota.</td>
-                </tr>
-                <tr>
-                    <td>WAN</td>
-                    <td>Jaringan area luas.</td>
-                    <td>Internet.</td>
-                </tr>
-            </table>
-
-        </div>
-        <!-- =================================
-     BAGIAN 4/5 - MATERI LANJUTAN
-================================== -->
-
-            <!-- PERANGKAT JARINGAN -->
-            <h2>5. Perangkat Jaringan Komputer</h2>
-
-            <p>
-                Perangkat jaringan merupakan komponen yang digunakan
-                untuk menghubungkan komputer dengan perangkat lainnya.
-                Setiap perangkat memiliki fungsi yang berbeda.
-            </p>
-
-            <h3>Jenis perangkat jaringan</h3>
-
-            <ul>
-                <li><strong>Router:</strong> menghubungkan jaringan yang berbeda dan menentukan jalur paket data.</li>
-                <li><strong>Switch:</strong> menghubungkan beberapa perangkat dalam jaringan LAN.</li>
-                <li><strong>Hub:</strong> mengirimkan data ke seluruh port yang terhubung.</li>
-                <li><strong>Access Point:</strong> menyediakan koneksi jaringan nirkabel.</li>
-                <li><strong>Modem:</strong> menghubungkan jaringan ke layanan internet melalui media komunikasi tertentu.</li>
-                <li><strong>Repeater:</strong> membantu memperluas jangkauan sinyal.</li>
-                <li><strong>NIC:</strong> antarmuka jaringan pada komputer.</li>
-            </ul>
-
-            <h3>Media transmisi jaringan</h3>
-
-            <p>Media transmisi adalah media yang digunakan untuk mengirimkan data dari satu perangkat ke perangkat lainnya.</p>
-
-            <table>
-                <tr>
-                    <th>Media</th>
-                    <th>Karakteristik</th>
-                </tr>
-                <tr>
-                    <td>UTP</td>
-                    <td>Kabel jaringan berbahan tembaga tanpa pelindung tambahan.</td>
-                </tr>
-                <tr>
-                    <td>STP</td>
-                    <td>Kabel twisted pair dengan pelindung gangguan elektromagnetik.</td>
-                </tr>
-                <tr>
-                    <td>Fiber Optic</td>
-                    <td>Menggunakan cahaya untuk mengirimkan data.</td>
-                </tr>
-                <tr>
-                    <td>Wireless</td>
-                    <td>Menggunakan gelombang radio tanpa kabel.</td>
-                </tr>
-            </table>
-
-            <!-- IP ADDRESS -->
-            <h2>6. IP Address dan Subnetting</h2>
-
-            <p>
-                IP Address merupakan alamat logis yang digunakan untuk
-                mengidentifikasi perangkat dalam jaringan komputer.
-                IP Address memungkinkan perangkat berkomunikasi
-                menggunakan protokol Internet Protocol.
-            </p>
-
-            <h3>Jenis IP Address</h3>
-
-            <ul>
-                <li><strong>IPv4:</strong> menggunakan alamat 32-bit.</li>
-                <li><strong>IPv6:</strong> menggunakan alamat 128-bit.</li>
-                <li><strong>Public IP:</strong> alamat yang digunakan pada jaringan yang terhubung ke internet.</li>
-                <li><strong>Private IP:</strong> alamat yang digunakan dalam jaringan privat.</li>
-                <li><strong>Static IP:</strong> alamat yang ditentukan secara manual.</li>
-                <li><strong>Dynamic IP:</strong> alamat yang diberikan secara otomatis, biasanya melalui DHCP.</li>
-            </ul>
-
-            <h3>Contoh alamat IPv4</h3>
-
-            <pre><code>192.168.1.1
-192.168.1.10
-192.168.1.20
-10.0.0.1</code></pre>
-
-            <h3>Subnet Mask</h3>
-
-            <p>
-                Subnet mask digunakan untuk membedakan bagian network
-                dan host dalam alamat IPv4.
-            </p>
-
-            <table>
-                <tr>
-                    <th>CIDR</th>
-                    <th>Jumlah alamat</th>
-                    <th>Host umum yang dapat digunakan</th>
-                </tr>
-                <tr>
-                    <td>/24</td>
-                    <td>256</td>
-                    <td>254</td>
-                </tr>
-                <tr>
-                    <td>/25</td>
-                    <td>128</td>
-                    <td>126</td>
-                </tr>
-                <tr>
-                    <td>/26</td>
-                    <td>64</td>
-                    <td>62</td>
-                </tr>
-                <tr>
-                    <td>/27</td>
-                    <td>32</td>
-                    <td>30</td>
-                </tr>
-                <tr>
-                    <td>/28</td>
-                    <td>16</td>
-                    <td>14</td>
-                </tr>
-                <tr>
-                    <td>/30</td>
-                    <td>4</td>
-                    <td>2</td>
-                </tr>
-            </table>
-
-            <div class="info-box">
-                <strong>Rumus subnetting:</strong>
-                <p>Jumlah alamat = 2<sup>jumlah bit host</sup></p>
-                <p>Jumlah host umum = 2<sup>jumlah bit host</sup> - 2</p>
-                <p>Catatan: rumus host umum ini berlaku untuk subnet IPv4 biasa, dengan beberapa pengecualian khusus.</p>
-            </div>
-
-            <!-- OSI -->
-            <h2>7. Model OSI dan TCP/IP</h2>
-
-            <p>
-                Model OSI merupakan model referensi yang menjelaskan
-                bagaimana komunikasi data berlangsung melalui tujuh
-                lapisan jaringan.
-            </p>
-
-            <h3>7 Lapisan OSI</h3>
-
-            <table>
-                <tr>
-                    <th>Layer</th>
-                    <th>Nama</th>
-                    <th>Fungsi</th>
-                </tr>
-                <tr>
-                    <td>7</td>
-                    <td>Application</td>
-                    <td>Layanan jaringan untuk aplikasi pengguna.</td>
-                </tr>
-                <tr>
-                    <td>6</td>
-                    <td>Presentation</td>
-                    <td>Format, enkripsi, dan kompresi data.</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Session</td>
-                    <td>Mengelola sesi komunikasi.</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Transport</td>
-                    <td>Pengiriman data antaraplikasi.</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Network</td>
-                    <td>Pengalamatan dan routing.</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Data Link</td>
-                    <td>Komunikasi dalam satu jaringan lokal.</td>
-                </tr>
-                <tr>
-                    <td>1</td>
-                    <td>Physical</td>
-                    <td>Pengiriman bit melalui media fisik.</td>
-                </tr>
-            </table>
-
-            <h3>Model TCP/IP</h3>
-
-            <ul>
-                <li>Application Layer</li>
-                <li>Transport Layer</li>
-                <li>Internet Layer</li>
-                <li>Network Access Layer</li>
-            </ul>
-
-            <!-- HARDWARE -->
-            <h2 id="hardware">8. Hardware Komputer</h2>
-
-            <p>
-                Hardware adalah seluruh komponen fisik komputer yang
-                dapat dilihat dan disentuh secara langsung.
-            </p>
-
-            <h3>Contoh hardware</h3>
-
-            <ul>
-                <li>Motherboard.</li>
-                <li>Processor.</li>
-                <li>RAM.</li>
-                <li>Hard Disk Drive.</li>
-                <li>Solid State Drive.</li>
-                <li>Power Supply Unit.</li>
-                <li>Monitor.</li>
-                <li>Keyboard dan Mouse.</li>
-            </ul>
-
-            <h3>Perawatan hardware</h3>
-
-            <ol>
-                <li>Menjaga kebersihan perangkat komputer.</li>
-                <li>Memastikan ventilasi tidak tertutup.</li>
-                <li>Menggunakan sumber listrik yang sesuai.</li>
-                <li>Mematikan komputer melalui prosedur yang benar.</li>
-                <li>Memeriksa kondisi kabel dan konektor.</li>
-            </ol>
-
-            <!-- SOFTWARE -->
-            <h2 id="software">9. Software dan Sistem Operasi</h2>
-
-            <p>
-                Software adalah sekumpulan instruksi atau program
-                yang digunakan untuk menjalankan tugas tertentu
-                pada komputer.
-            </p>
-
-            <h3>Jenis software</h3>
-
-            <ul>
-                <li><strong>System Software:</strong> perangkat lunak sistem.</li>
-                <li><strong>Application Software:</strong> aplikasi untuk pengguna.</li>
-                <li><strong>Utility Software:</strong> perangkat lunak pemeliharaan.</li>
-                <li><strong>Programming Software:</strong> alat untuk membuat program.</li>
-            </ul>
-
-            <h3>Contoh sistem operasi</h3>
-
-            <ul>
-                <li>Microsoft Windows.</li>
-                <li>Linux Ubuntu.</li>
-                <li>Debian.</li>
-                <li>Linux Mint.</li>
-                <li>Android.</li>
-                <li>macOS.</li>
-            </ul>
-
-            <!-- SERVER -->
-            <h2>10. Administrasi Server</h2>
-
-            <p>
-                Server merupakan sistem komputer atau perangkat lunak
-                yang menyediakan layanan kepada perangkat lain
-                melalui jaringan.
-            </p>
-
-            <h3>Jenis server</h3>
-
-            <ul>
-                <li><strong>Web Server:</strong> menyajikan halaman website.</li>
-                <li><strong>File Server:</strong> menyediakan penyimpanan dan berbagi file.</li>
-                <li><strong>DNS Server:</strong> menerjemahkan nama domain menjadi alamat IP.</li>
-                <li><strong>DHCP Server:</strong> memberikan konfigurasi IP secara otomatis.</li>
-                <li><strong>Database Server:</strong> mengelola penyimpanan data.</li>
-                <li><strong>Mail Server:</strong> mengelola layanan email.</li>
-            </ul>
-
-            <h3>Contoh perangkat lunak server</h3>
-
-            <ul>
-                <li>Apache HTTP Server.</li>
-                <li>Nginx.</li>
-                <li>MariaDB.</li>
-                <li>MySQL.</li>
-                <li>OpenSSH.</li>
-            </ul>
-
-            <!-- WEB -->
-            <h2>11. Dasar Pemrograman Web</h2>
-
-            <p>
-                Pemrograman web merupakan kegiatan membuat dan
-                mengembangkan halaman website yang dapat diakses
-                menggunakan browser.
-            </p>
-
-            <h3>Teknologi dasar website</h3>
-
-            <ul>
-                <li><strong>HTML:</strong> membangun struktur halaman.</li>
-                <li><strong>CSS:</strong> mengatur tampilan website.</li>
-                <li><strong>JavaScript:</strong> menambahkan interaksi.</li>
-                <li><strong>PHP:</strong> bahasa pemrograman sisi server.</li>
-                <li><strong>SQL:</strong> digunakan untuk mengelola database.</li>
-            </ul>
-
-            <h3>Contoh HTML sederhana</h3>
-
-            <pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="id"&gt;
-&lt;head&gt;
-    &lt;title&gt;Website Pertama&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Selamat Datang di TKJ&lt;/h1&gt;
-    &lt;p&gt;Belajar membuat website.&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
-
-            <!-- SECURITY -->
-            <h2 id="keamanan">12. Dasar Cyber Security</h2>
-
-            <p>
-                Cyber Security adalah bidang yang mempelajari cara
-                melindungi perangkat, jaringan, aplikasi, dan informasi
-                digital dari akses atau gangguan yang tidak diizinkan.
-            </p>
-
-            <h3>Prinsip keamanan informasi</h3>
-
-            <ul>
-                <li><strong>Confidentiality:</strong> menjaga kerahasiaan informasi.</li>
-                <li><strong>Integrity:</strong> menjaga keutuhan data.</li>
-                <li><strong>Availability:</strong> menjaga ketersediaan layanan.</li>
-            </ul>
-
-            <h3>Contoh ancaman keamanan</h3>
-
-            <ul>
-                <li>Phishing.</li>
-                <li>Malware.</li>
-                <li>Ransomware.</li>
-                <li>Pencurian akun.</li>
-                <li>Kebocoran informasi.</li>
-                <li>Serangan denial of service.</li>
-            </ul>
-
-            <div class="warning-box">
-                <strong>Etika praktik keamanan:</strong>
-                Pembelajaran keamanan jaringan harus dilakukan pada
-                perangkat dan sistem milik sendiri atau yang telah
-                memberikan izin pengujian.
-            </div>
-
-            <!-- TROUBLESHOOTING -->
-            <h2>13. Troubleshooting Jaringan</h2>
-
-            <p>
-                Troubleshooting adalah proses mencari penyebab
-                permasalahan dan menentukan solusi yang tepat.
-            </p>
-
-            <h3>Contoh masalah jaringan</h3>
-
-            <table>
-                <tr>
-                    <th>Masalah</th>
-                    <th>Pemeriksaan awal</th>
-                </tr>
-                <tr>
-                    <td>Tidak bisa terhubung ke Wi-Fi</td>
-                    <td>Periksa Wi-Fi dan konfigurasi perangkat.</td>
-                </tr>
-                <tr>
-                    <td>Tidak mendapatkan IP</td>
-                    <td>Periksa DHCP dan pengaturan jaringan.</td>
-                </tr>
-                <tr>
-                    <td>Internet lambat</td>
-                    <td>Periksa koneksi dan penggunaan bandwidth.</td>
-                </tr>
-                <tr>
-                    <td>Website tidak terbuka</td>
-                    <td>Periksa DNS dan konektivitas.</td>
-                </tr>
-            </table>
-
-            <h3>Perintah dasar jaringan</h3>
-
-            <pre><code>ipconfig
-ping 8.8.8.8
-tracert example.com
-nslookup example.com</code></pre>
-
-            <p>
-                Perintah tersebut dapat digunakan untuk membantu
-                memeriksa konfigurasi jaringan, konektivitas,
-                jalur komunikasi, dan resolusi DNS.
-            </p>
-
-        </div>
-                    <!-- MATERI TAMBAHAN -->
-            <section class="article-section" id="topologi">
-                <h2>14. Topologi Jaringan</h2>
-                <p>Topologi jaringan adalah pola atau bentuk hubungan antarperangkat dalam jaringan komputer.</p>
-
-                <h3>Jenis-jenis topologi</h3>
-                <ul>
-                    <li><strong>Bus:</strong> semua perangkat terhubung melalui satu kabel utama.</li>
-                    <li><strong>Star:</strong> semua perangkat terhubung ke perangkat pusat seperti switch.</li>
-                    <li><strong>Ring:</strong> perangkat terhubung membentuk lingkaran.</li>
-                    <li><strong>Mesh:</strong> perangkat memiliki beberapa jalur koneksi.</li>
-                    <li><strong>Tree:</strong> gabungan beberapa topologi yang membentuk struktur bertingkat.</li>
-                </ul>
-
-                <h3>Contoh penggunaan</h3>
-                <p>Topologi star banyak digunakan di laboratorium komputer sekolah karena mudah dikelola dan apabila satu kabel komputer bermasalah, perangkat lain biasanya tetap dapat terhubung.</p>
-            </section>
-
-            <section class="article-section" id="layanan-jaringan">
-                <h2>15. Layanan Jaringan Komputer</h2>
-
-                <h3>DNS (Domain Name System)</h3>
-                <p>DNS menerjemahkan nama domain menjadi alamat IP. Contohnya, nama domain sebuah situs dapat diterjemahkan menjadi alamat IP servernya.</p>
-
-                <h3>DHCP (Dynamic Host Configuration Protocol)</h3>
-                <p>DHCP memberikan konfigurasi jaringan secara otomatis kepada perangkat, seperti alamat IP, subnet mask, gateway, dan DNS.</p>
-
-                <h3>NAT (Network Address Translation)</h3>
-                <p>NAT menerjemahkan alamat IP privat menjadi alamat IP publik atau sebaliknya sesuai konfigurasi jaringan.</p>
-
-                <h3>VLAN (Virtual LAN)</h3>
-                <p>VLAN membagi satu jaringan fisik menjadi beberapa jaringan logis. Tujuannya antara lain memisahkan kelompok perangkat agar pengelolaan jaringan lebih teratur.</p>
-            </section>
-
-            <section class="article-section" id="linux">
-                <h2>16. Pengenalan Linux untuk TKJ</h2>
-                <p>Linux merupakan sistem operasi yang banyak digunakan pada server, komputer, dan perangkat jaringan.</p>
-
-                <h3>Perintah dasar Linux</h3>
-                <div class="code-box">
-                    <code>pwd</code>
-                    <p>Menampilkan lokasi direktori saat ini.</p>
-                    <code>ls</code>
-                    <p>Menampilkan daftar file dan folder.</p>
-                    <code>cd</code>
-                    <p>Berpindah direktori.</p>
-                    <code>mkdir belajar</code>
-                    <p>Membuat folder bernama belajar.</p>
-                    <code>ip addr</code>
-                    <p>Melihat informasi alamat IP perangkat.</p>
-                    <code>ping alamat-tujuan</code>
-                    <p>Menguji konektivitas ke alamat tujuan.</p>
-                </div>
-            </section>
-
-            <section class="article-section" id="keamanan">
-                <h2>17. Keamanan Jaringan</h2>
-                <p>Keamanan jaringan merupakan upaya melindungi perangkat, data, dan layanan jaringan dari akses yang tidak diizinkan.</p>
-
-                <h3>Hal yang perlu diperhatikan</h3>
-                <ul>
-                    <li>Gunakan kata sandi yang kuat dan berbeda untuk setiap akun.</li>
-                    <li>Perbarui sistem operasi dan perangkat lunak secara berkala.</li>
-                    <li>Gunakan firewall sesuai kebutuhan jaringan.</li>
-                    <li>Jangan membagikan informasi login kepada orang lain.</li>
-                    <li>Hindari mengunduh file dari sumber yang tidak jelas.</li>
-                    <li>Lakukan pencadangan data penting.</li>
-                </ul>
-
-                <p>Praktik keamanan siber harus dilakukan secara legal, bertanggung jawab, dan hanya pada perangkat atau jaringan yang memiliki izin untuk diuji.</p>
-            </section>
-
-            <section class="article-section" id="praktikum">
-                <h2>18. Praktikum Dasar TKJ</h2>
-
-                <h3>Praktikum 1: Mengenali alamat IP</h3>
-                <ol>
-                    <li>Buka pengaturan jaringan pada komputer.</li>
-                    <li>Cari informasi alamat IP perangkat.</li>
-                    <li>Catat alamat IP dan subnet mask.</li>
-                    <li>Identifikasi gateway dan DNS jika tersedia.</li>
-                </ol>
-
-                <h3>Praktikum 2: Menguji koneksi</h3>
-                <ol>
-                    <li>Buka Command Prompt atau terminal.</li>
-                    <li>Jalankan perintah <code>ping 127.0.0.1</code>.</li>
-                    <li>Amati hasil pengujian.</li>
-                    <li>Catat apakah koneksi berhasil atau mengalami kegagalan.</li>
-                </ol>
-
-                <h3>Praktikum 3: Membuat kabel jaringan</h3>
-                <p>Pelajari susunan warna kabel straight dan crossover melalui materi serta simulasi terlebih dahulu. Gunakan alat praktik dengan pengawasan guru.</p>
-            </section>
-
-            <!-- KUIS -->
-            <section class="article-section quiz-section" id="kuis">
-                <h2>19. Kuis Pengetahuan TKJ</h2>
-                <p>Uji pemahamanmu melalui pertanyaan berikut.</p>
-
-                <div class="quiz-question">
-                    <h3>1. Apa kepanjangan dari LAN?</h3>
-                    <label><input type="radio" name="q1" value="a"> Large Access Network</label>
-                    <label><input type="radio" name="q1" value="b"> Local Area Network</label>
-                    <label><input type="radio" name="q1" value="c"> Long Area Node</label>
-                </div>
-
-                <div class="quiz-question">
-                    <h3>2. Perangkat yang menghubungkan beberapa perangkat dalam LAN adalah?</h3>
-                    <label><input type="radio" name="q2" value="a"> Switch</label>
-                    <label><input type="radio" name="q2" value="b"> Keyboard</label>
-                    <label><input type="radio" name="q2" value="c"> Monitor</label>
-                </div>
-
-                <div class="quiz-question">
-                    <h3>3. Berapa jumlah alamat IP dalam subnet /24?</h3>
-                    <label><input type="radio" name="q3" value="a"> 64</label>
-                    <label><input type="radio" name="q3" value="b"> 128</label>
-                    <label><input type="radio" name="q3" value="c"> 256</label>
-                </div>
-
-                <div class="quiz-question">
-                    <h3>4. Apa fungsi DNS?</h3>
-                    <label><input type="radio" name="q4" value="a"> Menerjemahkan nama domain menjadi alamat IP</label>
-                    <label><input type="radio" name="q4" value="b"> Menyimpan file gambar</label>
-                    <label><input type="radio" name="q4" value="c"> Mengatur kecerahan monitor</label>
-                </div>
-
-                <div class="quiz-question">
-                    <h3>5. Apa fungsi utama firewall?</h3>
-                    <label><input type="radio" name="q5" value="a"> Memperbesar kapasitas RAM</label>
-                    <label><input type="radio" name="q5" value="b"> Mengatur dan menyaring lalu lintas jaringan</label>
-                    <label><input type="radio" name="q5" value="c"> Mengganti sistem operasi</label>
-                </div>
-
-                <button class="quiz-button" onclick="checkQuiz()">Periksa Jawaban</button>
-                <div id="quizResult" class="quiz-result"></div>
-            </section>
-
-        </div>
-        <!-- AKHIR ARTICLE BODY -->
-
-        <div class="article-footer">
-            <p><strong>TKJ ACADEMY</strong> — Belajar, Berlatih, dan Berkembang di Dunia Teknologi.</p>
         </div>
     </article>
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-        <div class="sidebar-widget">
-            <h3>Tentang TKJ</h3>
-            <p>Teknik Komputer dan Jaringan merupakan bidang keahlian yang mempelajari komputer, jaringan, sistem operasi, dan teknologi informasi.</p>
-        </div>
+    <!-- MATERI 2 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 02 · HARDWARE</span>
+            <h3 style="font-size:22px;">2. Hardware Komputer</h3>
 
-        <div class="sidebar-widget">
-            <h3>Daftar Materi</h3>
-            <ul class="sidebar-links">
-                <li><a href="#pengertian-tkj">Pengertian TKJ</a></li>
-                <li><a href="#hardware">Hardware Komputer</a></li>
-                <li><a href="#software">Software Komputer</a></li>
-                <li><a href="#jaringan">Jaringan Komputer</a></li>
-                <li><a href="#ip-address">IP Address</a></li>
-                <li><a href="#subnetting">Subnetting</a></li>
-                <li><a href="#topologi">Topologi Jaringan</a></li>
-                <li><a href="#layanan-jaringan">Layanan Jaringan</a></li>
-                <li><a href="#linux">Linux</a></li>
-                <li><a href="#keamanan">Keamanan Jaringan</a></li>
-                <li><a href="#praktikum">Praktikum</a></li>
-                <li><a href="#kuis">Kuis TKJ</a></li>
+            <p>
+                Hardware merupakan seluruh komponen fisik
+                komputer yang dapat dilihat dan disentuh.
+                Hardware bekerja sama agar komputer dapat
+                menjalankan tugasnya.
+            </p>
+
+            <h4 style="margin-top:18px;">Jenis perangkat keras</h4>
+            <ul style="padding-left:22px;">
+                <li>Motherboard: papan utama penghubung komponen.</li>
+                <li>Processor: menjalankan instruksi dan pemrosesan data.</li>
+                <li>RAM: menyimpan data sementara saat komputer bekerja.</li>
+                <li>SSD: menyimpan data menggunakan memori flash.</li>
+                <li>HDD: menyimpan data menggunakan piringan magnetik.</li>
+                <li>Power Supply: menyediakan daya listrik untuk komponen.</li>
+                <li>GPU: memproses tampilan grafis.</li>
             </ul>
         </div>
+    </article>
 
-        <div class="sidebar-widget">
-            <h3>Tujuan Pembelajaran</h3>
-            <p>Membantu siswa memahami dasar-dasar komputer dan jaringan, mengembangkan keterampilan praktik, serta mengenal teknologi informasi.</p>
+    <!-- MATERI 3 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 03 · SOFTWARE</span>
+            <h3 style="font-size:22px;">3. Software Komputer</h3>
+
+            <p>
+                Software adalah kumpulan instruksi atau program
+                yang digunakan untuk menjalankan fungsi tertentu
+                pada komputer.
+            </p>
+
+            <h4 style="margin-top:18px;">Jenis software</h4>
+            <ul style="padding-left:22px;">
+                <li>Sistem operasi: Windows, Linux, dan macOS.</li>
+                <li>Aplikasi perkantoran: pengolah kata dan spreadsheet.</li>
+                <li>Browser: Chrome, Firefox, dan Edge.</li>
+                <li>Software keamanan: aplikasi antivirus dan firewall.</li>
+                <li>Software pengembangan: editor kode dan compiler.</li>
+            </ul>
         </div>
+    </article>
 
-        <div class="sidebar-widget">
-            <h3>Semangat Belajar!</h3>
-            <p>Jangan hanya membaca teori. Cobalah praktik, lakukan pengamatan, dan dokumentasikan hasil belajarmu.</p>
+    <!-- MATERI 4 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 04 · JARINGAN KOMPUTER</span>
+            <h3 style="font-size:22px;">4. Pengertian Jaringan Komputer</h3>
+
+            <p>
+                Jaringan komputer merupakan hubungan antara
+                dua atau lebih perangkat agar dapat berkomunikasi,
+                bertukar data, dan berbagi sumber daya.
+            </p>
+
+            <h4 style="margin-top:18px;">Jenis jaringan berdasarkan cakupan</h4>
+            <ul style="padding-left:22px;">
+                <li>PAN: Personal Area Network.</li>
+                <li>LAN: Local Area Network.</li>
+                <li>MAN: Metropolitan Area Network.</li>
+                <li>WAN: Wide Area Network.</li>
+                <li>Internet: jaringan global yang menghubungkan banyak jaringan.</li>
+            </ul>
+
+            <h4 style="margin-top:18px;">Manfaat jaringan</h4>
+            <p>
+                Berbagi file, menggunakan printer bersama,
+                berkomunikasi, mengakses internet, dan
+                mengelola sumber daya secara terpusat.
+            </p>
         </div>
-    </aside>
+    </article>
 
-</main>
+    <!-- MATERI 5 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 05 · PERANGKAT JARINGAN</span>
+            <h3 style="font-size:22px;">5. Perangkat Jaringan</h3>
+
+            <p>
+                Perangkat jaringan membantu menghubungkan
+                komputer dan mengatur komunikasi data.
+            </p>
+
+            <ul style="padding-left:22px;">
+                <li>Router: menghubungkan jaringan yang berbeda.</li>
+                <li>Switch: menghubungkan perangkat dalam LAN.</li>
+                <li>Hub: mengirim data ke semua port yang terhubung.</li>
+                <li>Modem: mengubah sinyal sesuai teknologi koneksi.</li>
+                <li>Access Point: menyediakan akses jaringan nirkabel.</li>
+                <li>Repeater: membantu memperluas jangkauan sinyal.</li>
+                <li>NIC: antarmuka jaringan pada perangkat.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- MATERI 6 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 06 · IP ADDRESS</span>
+            <h3 style="font-size:22px;">6. IP Address</h3>
+
+            <p>
+                IP Address adalah alamat logis yang digunakan
+                untuk mengidentifikasi perangkat dalam jaringan IP.
+            </p>
+
+            <h4 style="margin-top:18px;">IPv4</h4>
+            <p>
+                IPv4 memiliki panjang 32 bit dan biasanya
+                ditulis dalam empat bagian angka desimal.
+            </p>
+
+            <p><b>Contoh:</b> 192.168.1.10</p>
+
+            <h4 style="margin-top:18px;">Jenis alamat IP</h4>
+            <ul style="padding-left:22px;">
+                <li>IP Public: alamat yang digunakan pada jaringan publik.</li>
+                <li>IP Private: alamat untuk penggunaan jaringan privat.</li>
+                <li>Static IP: alamat yang dikonfigurasi tetap.</li>
+                <li>Dynamic IP: alamat yang dapat diberikan secara otomatis.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- MATERI 7 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 07 · SUBNETTING</span>
+            <h3 style="font-size:22px;">7. Subnetting</h3>
+
+            <p>
+                Subnetting merupakan teknik membagi satu
+                jaringan IP menjadi beberapa jaringan yang
+                lebih kecil.
+            </p>
+
+            <h4 style="margin-top:18px;">Contoh prefix CIDR</h4>
+
+            <div style="overflow-x:auto;">
+                <table style="width:100%;border-collapse:collapse;font-size:13px;">
+                    <tr style="background:#eaf3fc;">
+                        <th style="padding:10px;border:1px solid #ddd;">Prefix</th>
+                        <th style="padding:10px;border:1px solid #ddd;">Total IP</th>
+                        <th style="padding:10px;border:1px solid #ddd;">Host umum</th>
+                    </tr>
+                    <tr>
+                        <td style="padding:10px;border:1px solid #ddd;">/24</td>
+                        <td style="padding:10px;border:1px solid #ddd;">256</td>
+                        <td style="padding:10px;border:1px solid #ddd;">254</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:10px;border:1px solid #ddd;">/25</td>
+                        <td style="padding:10px;border:1px solid #ddd;">128</td>
+                        <td style="padding:10px;border:1px solid #ddd;">126</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:10px;border:1px solid #ddd;">/28</td>
+                        <td style="padding:10px;border:1px solid #ddd;">16</td>
+                        <td style="padding:10px;border:1px solid #ddd;">14</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:10px;border:1px solid #ddd;">/30</td>
+                        <td style="padding:10px;border:1px solid #ddd;">4</td>
+                        <td style="padding:10px;border:1px solid #ddd;">2</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p style="margin-top:15px;">
+                Pada subnet IPv4 biasa, dua alamat umumnya
+                digunakan untuk network address dan broadcast address.
+            </p>
+        </div>
+    </article>
+
+    <!-- MATERI 8 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 08 · TOPOLOGI</span>
+            <h3 style="font-size:22px;">8. Topologi Jaringan</h3>
+
+            <p>
+                Topologi jaringan merupakan bentuk atau pola
+                hubungan antarperangkat dalam sebuah jaringan.
+            </p>
+
+            <ul style="padding-left:22px;">
+                <li>Star: perangkat terhubung ke titik pusat.</li>
+                <li>Bus: perangkat menggunakan satu jalur utama.</li>
+                <li>Ring: perangkat membentuk hubungan melingkar.</li>
+                <li>Mesh: perangkat memiliki beberapa jalur koneksi.</li>
+                <li>Tree: jaringan tersusun secara bertingkat.</li>
+                <li>Hybrid: gabungan dari beberapa topologi.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- MATERI 9 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 09 · SISTEM OPERASI JARINGAN</span>
+            <h3 style="font-size:22px;">9. Sistem Operasi Jaringan</h3>
+
+            <p>
+                Sistem operasi jaringan merupakan sistem
+                yang menyediakan layanan untuk mengelola
+                perangkat dan sumber daya jaringan.
+            </p>
+
+            <ul style="padding-left:22px;">
+                <li>Windows Server.</li>
+                <li>Linux Server.</li>
+                <li>Ubuntu Server.</li>
+                <li>Debian.</li>
+                <li>RouterOS.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- MATERI 10 -->
+    <article class="news-card" style="margin-bottom:22px;">
+        <div class="news-card-content" style="padding:25px;">
+            <span class="category">BAB 10 · KEAMANAN JARINGAN</span>
+            <h3 style="font-size:22px;">10. Keamanan Jaringan</h3>
+
+            <p>
+                Keamanan jaringan adalah usaha melindungi
+                perangkat, sistem, dan data dari akses
+                yang tidak diizinkan.
+            </p>
+
+            <ul style="padding-left:22px;">
+                <li>Firewall untuk menyaring lalu lintas jaringan.</li>
+                <li>Enkripsi untuk melindungi informasi.</li>
+                <li>Autentikasi untuk memverifikasi pengguna.</li>
+                <li>Backup untuk menjaga ketersediaan data.</li>
+                <li>Pembaruan sistem untuk memperbaiki keamanan.</li>
+            </ul>
+        </div>
+    </article>
+
+</section>
+<!-- GALERI FOTO -->
+<section id="galeri" style="margin-bottom:50px;">
+
+    <div class="section-heading">
+        <h2>Galeri Dunia TKJ</h2>
+        <a href="#praktik">LIHAT PRAKTIKUM →</a>
+    </div>
+
+    <p style="font-size:14px;color:#737d89;margin-bottom:22px;">
+        Dokumentasi visual perangkat komputer, infrastruktur jaringan,
+        teknologi server, dan kegiatan pembelajaran.
+    </p>
+
+    <div class="gallery-grid">
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="Komponen elektronik komputer" loading="lazy">
+            <figcaption>Komponen Elektronik Komputer</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900" alt="Infrastruktur server" loading="lazy">
+            <figcaption>Infrastruktur Server</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900" alt="Perangkat jaringan" loading="lazy">
+            <figcaption>Perangkat Jaringan Komputer</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" alt="Kegiatan teknologi" loading="lazy">
+            <figcaption>Kolaborasi Teknologi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900" alt="Praktik teknologi" loading="lazy">
+            <figcaption>Praktik Teknologi</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Pembelajaran digital" loading="lazy">
+            <figcaption>Pembelajaran Digital</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1563770660941-10a63607739e?w=900" alt="Perangkat komputer dan jaringan" loading="lazy">
+            <figcaption>Perangkat Komputer</figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=900" alt="Perakitan komputer" loading="lazy">
+            <figcaption>Perakitan Komputer</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<!-- MATERI LANJUTAN -->
+<section id="materi-lanjutan" style="margin-bottom:50px;">
+
+    <div class="section-heading">
+        <h2>Materi TKJ Lanjutan</h2>
+    </div>
+
+    <!-- BAB 11 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 11 · ROUTING</span>
+            <h3 style="font-size:21px;">11. Routing dan Cara Kerjanya</h3>
+
+            <p>
+                Routing adalah proses menentukan jalur yang digunakan
+                untuk mengirimkan paket data dari satu jaringan
+                menuju jaringan lainnya.
+            </p>
+
+            <h4>Jenis routing</h4>
+            <ul style="padding-left:22px;">
+                <li>Static Routing: rute ditentukan secara manual.</li>
+                <li>Dynamic Routing: rute dipelajari melalui protokol routing.</li>
+                <li>Default Routing: rute untuk tujuan yang tidak memiliki rute lebih spesifik.</li>
+            </ul>
+
+            <h4>Contoh protokol routing</h4>
+            <p>RIP, OSPF, dan BGP merupakan contoh protokol routing.</p>
+        </div>
+    </article>
+
+    <!-- BAB 12 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 12 · DNS DAN DHCP</span>
+            <h3 style="font-size:21px;">12. DNS dan DHCP</h3>
+
+            <h4>DNS</h4>
+            <p>
+                Domain Name System menerjemahkan nama domain
+                menjadi alamat IP sehingga pengguna lebih mudah
+                mengakses layanan internet.
+            </p>
+
+            <h4>DHCP</h4>
+            <p>
+                Dynamic Host Configuration Protocol memberikan
+                konfigurasi jaringan secara otomatis kepada
+                perangkat yang terhubung.
+            </p>
+
+            <h4>Informasi yang dapat diberikan DHCP</h4>
+            <ul style="padding-left:22px;">
+                <li>IP Address.</li>
+                <li>Subnet Mask.</li>
+                <li>Default Gateway.</li>
+                <li>DNS Server.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- BAB 13 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 13 · VLAN</span>
+            <h3 style="font-size:21px;">13. Virtual LAN</h3>
+
+            <p>
+                VLAN merupakan teknologi yang memungkinkan
+                satu jaringan fisik dibagi menjadi beberapa
+                jaringan logis.
+            </p>
+
+            <h4>Manfaat VLAN</h4>
+            <ul style="padding-left:22px;">
+                <li>Memisahkan kelompok perangkat.</li>
+                <li>Membantu pengelolaan jaringan.</li>
+                <li>Mengatur segmentasi jaringan.</li>
+                <li>Mendukung penerapan kebijakan keamanan.</li>
+            </ul>
+        </div>
+    </article>
+
+    <!-- BAB 14 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 14 · WIRELESS</span>
+            <h3 style="font-size:21px;">14. Jaringan Wireless</h3>
+
+            <p>
+                Jaringan wireless merupakan jaringan yang
+                menggunakan media nirkabel untuk menghubungkan
+                perangkat.
+            </p>
+
+            <h4>Teknologi wireless</h4>
+            <ul style="padding-left:22px;">
+                <li>Wi-Fi.</li>
+                <li>Bluetooth.</li>
+                <li>Hotspot.</li>
+                <li>Wireless Access Point.</li>
+            </ul>
+
+            <p>
+                Jaringan wireless mempermudah mobilitas,
+                tetapi tetap perlu memperhatikan keamanan
+                dan kualitas sinyal.
+            </p>
+        </div>
+    </article>
+
+    <!-- BAB 15 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 15 · LINUX</span>
+            <h3 style="font-size:21px;">15. Dasar Linux untuk TKJ</h3>
+
+            <p>
+                Linux merupakan sistem operasi yang banyak
+                digunakan pada server, perangkat jaringan,
+                komputer, dan lingkungan pengembangan.
+            </p>
+
+            <h4>Contoh perintah dasar</h4>
+
+            <div class="terminal-box">
+                <p>$ pwd</p>
+                <p>$ ls</p>
+                <p>$ cd Documents</p>
+                <p>$ mkdir latihan</p>
+                <p>$ ip addr</p>
+                <p>$ ping 127.0.0.1</p>
+            </div>
+
+            <p>
+                Perintah tersebut dapat digunakan untuk
+                mengenali direktori, file, dan informasi
+                jaringan pada sistem Linux.
+            </p>
+        </div>
+    </article>
+
+    <!-- BAB 16 -->
+    <article class="news-card" style="margin-bottom:20px;">
+        <div class="news-card-content" style="padding:24px;">
+            <span class="category">BAB 16 · TROUBLESHOOTING</span>
+            <h3 style="font-size:21px;">16. Troubleshooting Jaringan</h3>
+
+            <p>
+                Troubleshooting merupakan proses mengidentifikasi,
+                menganalisis, dan memperbaiki gangguan pada
+                komputer maupun jaringan.
+            </p>
+
+            <h4>Contoh masalah jaringan</h4>
+            <ul style="padding-left:22px;">
+                <li>Komputer tidak mendapatkan alamat IP.</li>
+                <li>Koneksi Wi-Fi terhubung tetapi tidak ada internet.</li>
+                <li>Kabel jaringan tidak terdeteksi.</li>
+                <li>DNS tidak dapat menerjemahkan nama domain.</li>
+                <li>Gateway tidak dapat dijangkau.</li>
+            </ul>
+
+            <h4>Alur pemeriksaan</h4>
+            <ol style="padding-left:22px;">
+                <li>Identifikasi gejala masalah.</li>
+                <li>Periksa koneksi fisik dan indikator perangkat.</li>
+                <li>Periksa konfigurasi IP.</li>
+                <li>Uji konektivitas.</li>
+                <li>Catat hasil dan lakukan perbaikan sesuai penyebab.</li>
+            </ol>
+        </div>
+    </article>
+
+</section>
+
+<!-- PRAKTIKUM -->
+<section id="praktik" style="margin-bottom:50px;">
+
+    <div class="section-heading">
+        <h2>Praktikum dan Kegiatan Pembelajaran</h2>
+    </div>
+
+    <div class="news-grid">
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=900" alt="Peralatan praktik" loading="lazy">
+            <div class="news-card-content">
+                <span class="category">PRAKTIKUM 01</span>
+                <h3>Mengenal Komponen Komputer</h3>
+                <p>Identifikasi fungsi motherboard, RAM, prosesor, penyimpanan, dan perangkat pendukung.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900" alt="Perangkat jaringan" loading="lazy">
+            <div class="news-card-content">
+                <span class="category">PRAKTIKUM 02</span>
+                <h3>Pengenalan Perangkat Jaringan</h3>
+                <p>Pelajari fungsi router, switch, modem, access point, dan kabel jaringan.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900" alt="Server jaringan" loading="lazy">
+            <div class="news-card-content">
+                <span class="category">PRAKTIKUM 03</span>
+                <h3>Pengenalan Server</h3>
+                <p>Pelajari konsep server, client, dan layanan jaringan melalui simulasi.</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- STYLE TAMBAHAN GALERI -->
+<style>
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+}
+
+.gallery-grid figure {
+    margin: 0;
+    background: white;
+    border: 1px solid #e5e9ef;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.gallery-grid figure:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-grid figcaption {
+    padding: 11px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.terminal-box {
+    background: #15202d;
+    color: #8fe5a5;
+    padding: 18px;
+    border-radius: 6px;
+    margin: 15px 0;
+    font-family: monospace;
+    overflow-x: auto;
+}
+
+.terminal-box p {
+    margin: 5px 0;
+}
+
+@media(max-width:850px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .gallery-grid img {
+        height: 125px;
+    }
+
+    .gallery-grid figcaption {
+        font-size: 10px;
+    }
+}
+</style>
+<!-- PANEL INFORMASI TAMBAHAN -->
+<section class="portal-bottom">
+  <div class="portal-box" id="tentang">
+    <span class="category">TENTANG KAMI</span>
+    <h2>Selamat Datang di TKJ ACADEMY</h2>
+    <p>
+      TKJ ACADEMY merupakan website pembelajaran Teknik Komputer dan
+      Jaringan (TKJ) yang dibuat sebagai media belajar digital bagi
+      siswa SMK Islam Assalam.
+    </p>
+    <p>
+      Website ini menyediakan materi komputer, jaringan, perangkat
+      keras, sistem operasi, konfigurasi jaringan, keamanan jaringan,
+      serta berbagai kegiatan praktik yang dapat dipelajari secara
+      bertahap.
+    </p>
+    <p>
+      Kami berharap website ini dapat membantu siswa memahami dunia
+      teknologi informasi dan meningkatkan keterampilan di bidang TKJ.
+    </p>
+  </div>
+
+  <aside class="portal-box">
+    <span class="category">MATERI POPULER</span>
+    <h2>Jelajahi Pembelajaran</h2>
+    <ul class="popular-list">
+      <li><a href="#daftar-materi">Dasar-Dasar Komputer</a></li>
+      <li><a href="#daftar-materi">Jaringan Komputer</a></li>
+      <li><a href="#daftar-materi">IP Address dan Subnetting</a></li>
+      <li><a href="#materi-lanjutan">Konfigurasi Routing</a></li>
+      <li><a href="#materi-lanjutan">Linux dan Terminal</a></li>
+      <li><a href="#praktik">Kegiatan Praktik TKJ</a></li>
+    </ul>
+  </aside>
+</section>
+
+<!-- KUIS TKJ -->
+<section class="quiz-section" id="kuis">
+  <div class="section-heading">
+    <div>
+      <span class="category">UJI PEMAHAMAN</span>
+      <h2>Latihan Soal TKJ</h2>
+      <p>Kerjakan soal berikut untuk menguji pemahamanmu.</p>
+    </div>
+  </div>
+
+  <div class="quiz-box">
+    <div class="quiz-question">
+      <h3>1. Apa kepanjangan dari LAN?</h3>
+      <label><input type="radio" name="q1" value="a"> Large Area Network</label>
+      <label><input type="radio" name="q1" value="b"> Local Area Network</label>
+      <label><input type="radio" name="q1" value="c"> Long Access Network</label>
+    </div>
+
+    <div class="quiz-question">
+      <h3>2. Perangkat yang digunakan untuk menghubungkan beberapa perangkat dalam jaringan LAN adalah?</h3>
+      <label><input type="radio" name="q2" value="a"> Switch</label>
+      <label><input type="radio" name="q2" value="b"> Printer</label>
+      <label><input type="radio" name="q2" value="c"> Scanner</label>
+    </div>
+
+    <div class="quiz-question">
+      <h3>3. Berapa jumlah alamat IP pada subnet /24?</h3>
+      <label><input type="radio" name="q3" value="a"> 128 alamat</label>
+      <label><input type="radio" name="q3" value="b"> 64 alamat</label>
+      <label><input type="radio" name="q3" value="c"> 256 alamat</label>
+    </div>
+
+    <div class="quiz-question">
+      <h3>4. Apa fungsi utama DNS?</h3>
+      <label><input type="radio" name="q4" value="a"> Menerjemahkan nama domain menjadi alamat IP</label>
+      <label><input type="radio" name="q4" value="b"> Membersihkan virus komputer</label>
+      <label><input type="radio" name="q4" value="c"> Mengatur kecerahan layar</label>
+    </div>
+
+    <div class="quiz-question">
+      <h3>5. Apa fungsi firewall dalam jaringan?</h3>
+      <label><input type="radio" name="q5" value="a"> Memperbesar kapasitas RAM</label>
+      <label><input type="radio" name="q5" value="b"> Membantu mengatur dan menyaring lalu lintas jaringan</label>
+      <label><input type="radio" name="q5" value="c"> Mengganti sistem operasi</label>
+    </div>
+
+    <button class="quiz-button" onclick="checkQuiz()">Periksa Jawaban</button>
+    <div class="quiz-result" id="quizResult"></div>
+  </div>
+</section>
+
+<!-- PENUTUP CONTAINER UTAMA -->
+</div>
 
 <!-- FOOTER -->
 <footer class="site-footer">
-    <div class="footer-content">
-        <h2>TKJ ACADEMY</h2>
-        <p>Media Pembelajaran Teknik Komputer dan Jaringan</p>
-        <p>SMK Islam Assalam</p>
-        <div class="footer-line"></div>
-        <p class="copyright">
-            &copy; <span id="year"></span> TKJ ACADEMY. Dibuat untuk media pembelajaran.
-        </p>
+  <div class="footer-inner">
+    <div>
+      <h2>TKJ ACADEMY</h2>
+      <p>Media pembelajaran Teknik Komputer dan Jaringan.</p>
+      <p>SMK Islam Assalam</p>
     </div>
+
+    <div>
+      <h3>Navigasi</h3>
+      <a href="#beranda">Beranda</a>
+      <a href="#berita">Berita</a>
+      <a href="#materi">Materi</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#tentang">Tentang</a>
+    </div>
+
+    <div>
+      <h3>Informasi</h3>
+      <p>Website edukasi TKJ</p>
+      <p>Belajar teknologi dari dasar.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © <span id="currentYear"></span> TKJ ACADEMY — SMK Islam Assalam.
+    All Rights Reserved.
+  </div>
 </footer>
 
-<button id="backTop" class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Kembali ke atas">↑</button>
+<button class="back-top" id="backTop" onclick="goToTop()" title="Kembali ke atas">
+  ↑
+</button>
 
 <!-- STYLE TAMBAHAN -->
 <style>
-.site-header {
-    background: #ffffff;
-    box-shadow: 0 2px 12px rgba(0,0,0,.07);
+.portal-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  margin: 45px 0;
 }
 
-.logo-area {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 18px 5%;
+.portal-box {
+  background: #fff;
+  border: 1px solid #e7eaf0;
+  padding: 28px;
+  border-radius: 8px;
 }
 
-.logo-mark {
-    width: 55px;
-    height: 55px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 12px;
-    background: #073b75;
-    color: white;
-    font-weight: 800;
-    font-size: 19px;
+.portal-box h2 {
+  font-size: 23px;
+  margin: 12px 0;
+  color: #172b4d;
 }
 
-.logo-text h2 {
-    margin: 0;
-    color: #073b75;
-    font-size: 23px;
+.portal-box p {
+  color: #5d6878;
+  line-height: 1.9;
+  margin-bottom: 12px;
 }
 
-.logo-text p {
-    margin: 4px 0 0;
-    color: #777;
-    font-size: 12px;
+.popular-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
 }
 
-.main-navigation {
-    background: #073b75;
+.popular-list li {
+  border-bottom: 1px solid #edf0f4;
+  padding: 12px 0;
 }
 
-.nav-menu {
-    display: flex;
-    justify-content: center;
-    gap: 5px;
-    list-style: none;
-    margin: 0;
-    padding: 0 5%;
+.popular-list a {
+  color: #263b5b;
+  text-decoration: none;
+  font-weight: 600;
 }
 
-.nav-menu a {
-    display: block;
-    padding: 15px 17px;
-    color: #fff;
-    text-decoration: none;
+.popular-list a:hover {
+  color: #0878d1;
 }
 
-.nav-menu a:hover {
-    background: #0b559d;
+.quiz-section {
+  margin: 45px 0;
 }
 
-.search-area {
-    display: none;
-    padding: 12px 5%;
-    background: #f3f6fa;
-}
-
-.search-area.active {
-    display: block;
-}
-
-.search-area input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d6dce5;
-    border-radius: 6px;
-}
-
-.hero {
-    background: linear-gradient(120deg,#073b75,#1478bd);
-    color: #fff;
-    padding: 55px 6%;
-}
-
-.hero h1 {
-    font-size: clamp(27px,4vw,42px);
-    margin: 10px 0;
-}
-
-.hero p {
-    max-width: 700px;
-    line-height: 1.8;
-}
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 35px auto;
-}
-
-.content-layout {
-    display: grid;
-    grid-template-columns: minmax(0,2fr) minmax(240px,1fr);
-    gap: 30px;
-    align-items: start;
-}
-
-.main-article,
-.sidebar-widget {
-    background: #fff;
-    padding: 24px;
-    border-radius: 9px;
-    box-shadow: 0 3px 16px rgba(0,0,0,.05);
-}
-
-.article-section {
-    margin: 35px 0;
-    line-height: 1.8;
-}
-
-.article-section h2 {
-    color: #073b75;
-    border-bottom: 2px solid #e7edf5;
-    padding-bottom: 10px;
-}
-
-.article-section h3 {
-    color: #174f83;
-    margin-top: 22px;
-}
-
-.article-section li {
-    margin-bottom: 8px;
-}
-
-.article-image {
-    width: 100%;
-    max-height: 390px;
-    object-fit: cover;
-    border-radius: 9px;
-}
-
-.sidebar {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.sidebar-widget h3 {
-    color: #073b75;
-    margin-top: 0;
-}
-
-.sidebar-links {
-    padding-left: 18px;
-    line-height: 2;
-}
-
-.sidebar-links a {
-    color: #245b91;
-    text-decoration: none;
-}
-
-.sidebar-links a:hover {
-    text-decoration: underline;
-}
-
-.code-box {
-    background: #f1f4f8;
-    padding: 17px;
-    border-radius: 8px;
-    border-left: 4px solid #1478bd;
-}
-
-.code-box code {
-    display: inline-block;
-    color: #073b75;
-    font-weight: bold;
-    margin-top: 8px;
+.quiz-box {
+  background: #fff;
+  border: 1px solid #e5e9ef;
+  border-radius: 8px;
+  padding: 25px;
 }
 
 .quiz-question {
-    padding: 15px;
-    margin: 18px 0;
-    border: 1px solid #e1e6ee;
-    border-radius: 8px;
+  padding: 18px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.quiz-question h3 {
+  font-size: 16px;
+  color: #172b4d;
+  margin-bottom: 13px;
 }
 
 .quiz-question label {
-    display: block;
-    padding: 7px 0;
-    cursor: pointer;
+  display: block;
+  padding: 8px 0;
+  color: #596579;
+  cursor: pointer;
+}
+
+.quiz-question input {
+  margin-right: 8px;
+  accent-color: #0878d1;
 }
 
 .quiz-button {
-    background: #073b75;
-    color: white;
-    border: 0;
-    border-radius: 6px;
-    padding: 12px 22px;
-    cursor: pointer;
-    font-size: 15px;
+  margin-top: 22px;
+  background: #0878d1;
+  color: white;
+  border: none;
+  padding: 13px 23px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
 .quiz-button:hover {
-    background: #1265a9;
+  background: #075fa7;
 }
 
 .quiz-result {
-    margin-top: 15px;
-    font-weight: bold;
-    line-height: 1.7;
-}
-
-.article-footer {
-    border-top: 1px solid #e5e9ef;
-    margin-top: 35px;
-    padding-top: 20px;
-    color: #687486;
+  margin-top: 18px;
+  font-weight: bold;
+  line-height: 1.7;
 }
 
 .site-footer {
-    background: #082b50;
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-    margin-top: 50px;
+  background: #10233f;
+  color: #fff;
+  margin-top: 55px;
 }
 
-.footer-content h2 {
-    margin-bottom: 8px;
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
 }
 
-.footer-line {
-    height: 1px;
-    max-width: 500px;
-    margin: 22px auto;
-    background: rgba(255,255,255,.25);
+.footer-inner h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
 }
 
-.copyright {
-    font-size: 13px;
-    color: #c9d7e7;
+.footer-inner h3 {
+  margin-bottom: 15px;
+}
+
+.footer-inner p,
+.footer-inner a {
+  display: block;
+  color: #c6d0df;
+  font-size: 14px;
+  line-height: 1.9;
+  text-decoration: none;
+}
+
+.footer-inner a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #30435d;
+  text-align: center;
+  padding: 18px;
+  color: #c6d0df;
+  font-size: 13px;
 }
 
 .back-top {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    width: 45px;
-    height: 45px;
-    border: none;
-    border-radius: 50%;
-    background: #073b75;
-    color: white;
-    font-size: 24px;
-    cursor: pointer;
-    box-shadow: 0 3px 12px rgba(0,0,0,.2);
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: #0878d1;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px #0003;
+  z-index: 99;
 }
 
-@media(max-width:800px) {
-    .content-layout {
-        grid-template-columns: 1fr;
-    }
+@media (max-width: 768px) {
+  .portal-bottom {
+    grid-template-columns: 1fr;
+  }
 
-    .container {
-        width: 94%;
-    }
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
 
-    .main-article {
-        padding: 17px;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-menu {
-        display: none;
-        flex-direction: column;
-        padding: 0;
-    }
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    .nav-menu a {
-        padding: 12px 20px;
-    }
-
-    .hero {
-        padding: 38px 6%;
-    }
+  .portal-box {
+    padding: 20px;
+  }
 }
 </style>
 
 <!-- JAVASCRIPT -->
 <script>
-document.getElementById("year").textContent = new Date().getFullYear();
-
 function toggleSearch() {
-    const search = document.querySelector(".search-area");
-    if (search) {
-        search.classList.toggle("active");
-    }
+  const panel = document.getElementById("searchPanel");
+  if (panel) {
+    panel.classList.toggle("show");
+  }
 }
 
 function toggleMenu() {
-    const menu = document.querySelector(".nav-menu");
-    if (menu) {
-        menu.classList.toggle("active");
-    }
+  const menu = document.getElementById("navMenu");
+  if (menu) {
+    menu.classList.toggle("show");
+  }
 }
 
-function searchMaterial() {
-    const input = document.querySelector(".search-area input");
-    if (!input) return;
+function searchWebsite(event) {
+  event.preventDefault();
 
-    const keyword = input.value.trim().toLowerCase();
-    const sections = document.querySelectorAll(".article-section");
+  const input = document.querySelector("#searchForm input");
+  const keyword = input ? input.value.trim().toLowerCase() : "";
 
-    sections.forEach(function(section) {
-        const text = section.textContent.toLowerCase();
-        section.style.display = (!keyword || text.includes(keyword)) ? "" : "none";
+  if (!keyword) {
+    alert("Masukkan kata kunci pencarian terlebih dahulu.");
+    return;
+  }
+
+  const cards = document.querySelectorAll(
+    ".news-card, .article-card, .gallery-item"
+  );
+
+  let found = null;
+
+  cards.forEach(card => {
+    card.style.outline = "";
+    card.style.outlineOffset = "";
+    if (!found && card.innerText.toLowerCase().includes(keyword)) {
+      found = card;
+    }
+  });
+
+  if (found) {
+    found.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
     });
+
+    found.style.outline = "3px solid #0878d1";
+    found.style.outlineOffset = "5px";
+
+    setTimeout(() => {
+      found.style.outline = "";
+      found.style.outlineOffset = "";
+    }, 3000);
+  } else {
+    alert("Materi atau berita tidak ditemukan. Coba kata kunci lain.");
+  }
 }
 
 function checkQuiz() {
-    const answers = {
-        q1: "b",
-        q2: "a",
-        q3: "c",
-        q4: "a",
-        q5: "b"
-    };
+  const answers = {
+    q1: "b",
+    q2: "a",
+    q3: "c",
+    q4: "a",
+    q5: "b"
+  };
 
-    let score = 0;
-    let unanswered = 0;
+  let score = 0;
+  let unanswered = 0;
 
-    for (const question in answers) {
-        const selected = document.querySelector(
-            'input[name="' + question + '"]:checked'
-        );
+  for (const question in answers) {
+    const selected = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
 
-        if (!selected) {
-            unanswered++;
-        } else if (selected.value === answers[question]) {
-            score++;
-        }
+    if (!selected) {
+      unanswered++;
+    } else if (selected.value === answers[question]) {
+      score++;
     }
+  }
 
-    const result = document.getElementById("quizResult");
+  const result = document.getElementById("quizResult");
 
-    if (unanswered > 0) {
-        result.textContent = "Masih ada " + unanswered + " soal yang belum dijawab.";
-        return;
-    }
+  if (unanswered > 0) {
+    result.innerHTML =
+      "Masih ada " + unanswered +
+      " soal yang belum dijawab. Lengkapi semua soal dahulu.";
+    return;
+  }
 
-    result.textContent = "Nilai kamu: " + score + " dari 5. " +
-        (score === 5 ? "Hebat! Semua jawaban benar!" :
-        score >= 3 ? "Bagus! Terus tingkatkan pemahamanmu." :
-        "Tetap semangat! Pelajari kembali materinya.");
+  result.innerHTML =
+    "Nilai kamu: " + score + " dari 5 soal.<br>" +
+    (score === 5
+      ? "Hebat! Semua jawaban benar."
+      : "Tetap semangat belajar TKJ. Coba pelajari kembali materi yang tersedia.");
 }
+
+function goToTop() {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
 </html>
-        
-        
